@@ -1,0 +1,11 @@
+--- a/vllm/v1/core/single_type_kv_cache_manager.py
++++ b/vllm/v1/core/single_type_kv_cache_manager.py
+@@ -737,6 +737,6 @@
+ 
+         """
+-        # Free blocks in reverse order so that the tail blocks are freed first.
+-        self.block_pool.free_blocks(reversed(self.pop_blocks_for_free(request_id)))
++        # Lab change: free the chain head first, to measure what the reverse order was for.
++        self.block_pool.free_blocks(self.pop_blocks_for_free(request_id))
+ 
+     def cache_blocks_on_free(self, request: Request) -> None:

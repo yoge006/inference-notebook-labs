@@ -1,0 +1,76 @@
+# The fake engine: one Deployment, one Service for clients, one headless Service
+# that gives Prometheus the address of every ready pod.
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: fake-engine
+  labels:
+    app: fake-engine
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: fake-engine
+  template:
+    metadata:
+      labels:
+        app: fake-engine
+    spec:
+      terminationGracePeriodSeconds: 40
+      containers:
+        - name: engine
+          image: fake-engine:0.1
+          imagePullPolicy: IfNotPresent
+          args:
+            - --slots=4
+            - --tokens-per-second=10
+            - --first-token-delay=0.2
+            - --startup-delay=20
+            - --drain-seconds=25
+          ports:
+            - name: http
+              containerPort: 8000
+          startupProbe:
+            httpGet:
+              path: /health
+              port: http
+            periodSeconds: 2
+            failureThreshold: 30
+          readinessProbe:
+            httpGet:
+              path: /health
+              port: http
+            periodSeconds: 2
+          lifecycle:
+            preStop:
+              exec:
+                command: ["sleep", "5"]
+          resources:
+            requests:
+              cpu: 50m
+              memory: 64Mi
+---
+apiVersion: v1
+kind: Service
+metadata:
+  name: fake-engine
+spec:
+  selector:
+    app: fake-engine
+  ports:
+    - name: http
+      port: 8000
+      targetPort: http
+---
+apiVersion: v1
+kind: Service
+metadata:
+  name: fake-engine-pods
+spec:
+  clusterIP: None
+  selector:
+    app: fake-engine
+  ports:
+    - name: http
+      port: 8000
+      targetPort: http

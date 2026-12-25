@@ -1,0 +1,292 @@
+[
+ {
+  "id": 1,
+  "prompt": "What is 17 times 23?",
+  "accept": [
+   "391"
+  ]
+ },
+ {
+  "id": 2,
+  "prompt": "What is 144 divided by 12?",
+  "accept": [
+   "12",
+   "twelve"
+  ]
+ },
+ {
+  "id": 3,
+  "prompt": "What is 2 to the power of 10?",
+  "accept": [
+   "1024"
+  ]
+ },
+ {
+  "id": 4,
+  "prompt": "What is 15% of 200?",
+  "accept": [
+   "30",
+   "thirty"
+  ]
+ },
+ {
+  "id": 5,
+  "prompt": "What is the square root of 169?",
+  "accept": [
+   "13",
+   "thirteen"
+  ]
+ },
+ {
+  "id": 6,
+  "prompt": "What is 1000 minus 387?",
+  "accept": [
+   "613"
+  ]
+ },
+ {
+  "id": 7,
+  "prompt": "What is 7 factorial?",
+  "accept": [
+   "5040"
+  ]
+ },
+ {
+  "id": 8,
+  "prompt": "How many seconds are in one hour?",
+  "accept": [
+   "3600"
+  ]
+ },
+ {
+  "id": 9,
+  "prompt": "How many minutes are in one day?",
+  "accept": [
+   "1440"
+  ]
+ },
+ {
+  "id": 10,
+  "prompt": "What is the next prime number after 31?",
+  "accept": [
+   "37"
+  ]
+ },
+ {
+  "id": 11,
+  "prompt": "What do the angles of a triangle add up to, in degrees?",
+  "accept": [
+   "180"
+  ]
+ },
+ {
+  "id": 12,
+  "prompt": "How many bits are in a byte?",
+  "accept": [
+   "8",
+   "eight"
+  ]
+ },
+ {
+  "id": 13,
+  "prompt": "How many bytes are in a kibibyte?",
+  "accept": [
+   "1024"
+  ]
+ },
+ {
+  "id": 14,
+  "prompt": "What is the hexadecimal number FF in decimal?",
+  "accept": [
+   "255"
+  ]
+ },
+ {
+  "id": 15,
+  "prompt": "What is the binary number 1010 in decimal?",
+  "accept": [
+   "10",
+   "ten"
+  ]
+ },
+ {
+  "id": 16,
+  "prompt": "What is the capital of France?",
+  "accept": [
+   "paris"
+  ]
+ },
+ {
+  "id": 17,
+  "prompt": "What is the capital of Japan?",
+  "accept": [
+   "tokyo"
+  ]
+ },
+ {
+  "id": 18,
+  "prompt": "What is the capital of Australia?",
+  "accept": [
+   "canberra"
+  ]
+ },
+ {
+  "id": 19,
+  "prompt": "What is the capital of Canada?",
+  "accept": [
+   "ottawa"
+  ]
+ },
+ {
+  "id": 20,
+  "prompt": "What is the chemical symbol for gold?",
+  "accept": [
+   "au"
+  ]
+ },
+ {
+  "id": 21,
+  "prompt": "What is the chemical symbol for sodium?",
+  "accept": [
+   "na"
+  ]
+ },
+ {
+  "id": 22,
+  "prompt": "How many planets are in the Solar System?",
+  "accept": [
+   "8",
+   "eight"
+  ]
+ },
+ {
+  "id": 23,
+  "prompt": "What is the largest planet in the Solar System?",
+  "accept": [
+   "jupiter"
+  ]
+ },
+ {
+  "id": 24,
+  "prompt": "At what temperature in degrees Celsius does water freeze at sea level?",
+  "accept": [
+   "0",
+   "zero"
+  ]
+ },
+ {
+  "id": 25,
+  "prompt": "How many sides does a hexagon have?",
+  "accept": [
+   "6",
+   "six"
+  ]
+ },
+ {
+  "id": 26,
+  "prompt": "How many letters are in the English alphabet?",
+  "accept": [
+   "26"
+  ]
+ },
+ {
+  "id": 27,
+  "prompt": "What is the opposite of the word hot?",
+  "accept": [
+   "cold"
+  ]
+ },
+ {
+  "id": 28,
+  "prompt": "What is the plural of mouse, the animal?",
+  "accept": [
+   "mice"
+  ]
+ },
+ {
+  "id": 29,
+  "prompt": "What is the past tense of the verb go?",
+  "accept": [
+   "went"
+  ]
+ },
+ {
+  "id": 30,
+  "prompt": "Which of these two words reads the same backwards: level or lever?",
+  "accept": [
+   "level"
+  ]
+ },
+ {
+  "id": 31,
+  "prompt": "If today is Monday, what day will it be in three days?",
+  "accept": [
+   "thursday"
+  ]
+ },
+ {
+  "id": 32,
+  "prompt": "Which month comes straight after September?",
+  "accept": [
+   "october"
+  ]
+ },
+ {
+  "id": 33,
+  "prompt": "How many days are in a leap year?",
+  "accept": [
+   "366"
+  ]
+ },
+ {
+  "id": 34,
+  "prompt": "Tom is taller than Ann. Ann is taller than Raj. Who is the shortest?",
+  "accept": [
+   "raj"
+  ]
+ },
+ {
+  "id": 35,
+  "prompt": "A train leaves at 14:20 and arrives at 16:05. How many minutes does the journey take?",
+  "accept": [
+   "105"
+  ]
+ },
+ {
+  "id": 36,
+  "prompt": "What is three quarters as a decimal?",
+  "accept": [
+   "0.75"
+  ]
+ },
+ {
+  "id": 37,
+  "prompt": "How many grams are in 2.5 kilograms?",
+  "accept": [
+   "2500"
+  ]
+ },
+ {
+  "id": 38,
+  "prompt": "What is 9 times 8?",
+  "accept": [
+   "72"
+  ]
+ },
+ {
+  "id": 39,
+  "prompt": "How many legs does a spider have?",
+  "accept": [
+   "8",
+   "eight"
+  ]
+ },
+ {
+  "id": 40,
+  "prompt": "In Python, what does len(\"token\") return?",
+  "accept": [
+   "5",
+   "five"
+  ]
+ }
+]

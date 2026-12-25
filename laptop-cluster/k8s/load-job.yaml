@@ -1,0 +1,23 @@
+# The load, run inside the cluster so that the Service spreads it over the replicas.
+# Three phases: 0.5 requests a second for 1 minute, 2 for 6 minutes, 0.5 for 2 minutes.
+# Arrivals are evenly spaced, so that the count of requests in flight is steady enough to predict.
+apiVersion: batch/v1
+kind: Job
+metadata:
+  name: load
+spec:
+  backoffLimit: 0
+  template:
+    spec:
+      restartPolicy: Never
+      containers:
+        - name: load
+          image: fake-engine:0.1
+          imagePullPolicy: IfNotPresent
+          command: ["python", "/app/load.py"]
+          args:
+            - --url=http://fake-engine:8000
+            - --rates=0.5,2,0.5
+            - --phase-seconds=60,360,120
+            - --arrivals=uniform
+            - --max-tokens=50

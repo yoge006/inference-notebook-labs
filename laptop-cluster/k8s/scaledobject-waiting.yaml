@@ -1,0 +1,23 @@
+# First attempt: scale on the requests that are waiting, 4 for each replica.
+apiVersion: keda.sh/v1alpha1
+kind: ScaledObject
+metadata:
+  name: fake-engine
+spec:
+  scaleTargetRef:
+    name: fake-engine
+  minReplicaCount: 1
+  maxReplicaCount: 6
+  advanced:
+    horizontalPodAutoscalerConfig:
+      behavior:
+        scaleDown:
+          stabilizationWindowSeconds: 60
+  triggers:
+    - type: prometheus
+      name: waiting
+      metricType: AverageValue
+      metadata:
+        serverAddress: http://prometheus.default.svc.cluster.local:9090
+        query: sum(vllm:num_requests_waiting)
+        threshold: "4"

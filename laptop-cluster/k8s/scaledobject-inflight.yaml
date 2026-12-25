@@ -1,0 +1,24 @@
+# Second attempt: scale on the requests in flight (running plus waiting),
+# 3 for each replica, which is 75% of a replica's 4 slots.
+apiVersion: keda.sh/v1alpha1
+kind: ScaledObject
+metadata:
+  name: fake-engine
+spec:
+  scaleTargetRef:
+    name: fake-engine
+  minReplicaCount: 1
+  maxReplicaCount: 6
+  advanced:
+    horizontalPodAutoscalerConfig:
+      behavior:
+        scaleDown:
+          stabilizationWindowSeconds: 60
+  triggers:
+    - type: prometheus
+      name: in-flight
+      metricType: AverageValue
+      metadata:
+        serverAddress: http://prometheus.default.svc.cluster.local:9090
+        query: sum(vllm:num_requests_running) + sum(vllm:num_requests_waiting)
+        threshold: "3"
